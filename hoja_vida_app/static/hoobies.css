@@ -1,0 +1,109 @@
+body{
+    margin:0;
+    padding:40px 20px;
+
+    background:
+        radial-gradient(circle at top,#2563eb,transparent 35%),
+        #0f172a;
+
+    font-family:"Segoe UI", Arial;
+
+    color:white;
+
+    text-align:center;
+}
+
+h1{
+    font-size:50px;
+
+    background: linear-gradient(90deg,#60a5fa,#a78bfa);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+}
+
+/* contenedor general */
+.contenedor{
+    display:flex;
+    flex-direction:column;
+    gap:50px;
+    align-items:center;
+}
+
+/* bloques */
+.bloque{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:25px;
+
+    max-width:900px;
+
+    background:rgba(255,255,255,.10);
+    padding:20px;
+    border-radius:20px;
+
+    backdrop-filter:blur(10px);
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+/* video */
+video{
+    width:350px;
+    border-radius:15px;
+}
+
+/* texto */
+.texto{
+    text-align:left;
+    max-width:400px;
+}
+
+.texto h2{
+    color:#60a5fa;
+}
+
+.texto p{
+    color:#e2e8f0;
+    line-height:1.6;
+}
+
+/* izquierda y derecha */
+.izquierda{
+    flex-direction:row;
+}
+
+.derecha{
+    flex-direction:row-reverse;
+}
+
+/* botón home */
+.btn-home{
+    font-size:40px;
+    text-decoration:none;
+    display:inline-block;
+    margin-top:40px;
+}
+
+.btn-home:hover{
+    transform:scale(1.2);
+}
+
+/* responsive */
+@media(max-width:768px){
+
+    .bloque{
+        flex-direction:column !important;
+        text-align:center;
+    }
+
+    .texto{
+        text-align:center;
+    }
+
+    video{
+        width:100%;
+    }
+}

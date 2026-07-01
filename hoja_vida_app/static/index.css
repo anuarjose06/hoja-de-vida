@@ -1,0 +1,187 @@
+body {
+
+    min-height:100vh;
+
+    margin:0;
+
+    background:
+    radial-gradient(circle at top,#2563eb,transparent 35%),
+    #0f172a;
+
+    font-family:"Segoe UI",Arial,sans-serif;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+
+}
+
+
+
+h1 {
+
+    font-size:55px;
+
+    background:linear-gradient(
+    90deg,#60a5fa,#a78bfa
+    );
+
+    background-clip:text;
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+}
+
+
+
+p {
+
+    font-size:20px;
+
+    color:#e2e8f0;
+
+}
+
+
+
+button, select {
+
+    width:260px;
+
+    height:55px;
+
+    display:block;
+
+    margin:18px auto;
+
+    box-sizing:border-box;
+
+}
+
+
+
+button {
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,.3);
+
+}
+
+
+
+button:hover {
+
+    background:#7c3aed;
+
+    transform:translateY(-5px);
+
+}
+
+
+
+select {
+
+    width:260px;
+    height:55px;
+
+    background:rgba(255,255,255,0.15);
+
+    color:white;
+
+    border:2px solid #60a5fa;
+
+    border-radius:15px;
+
+    padding:0 20px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    outline:none;
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s;
+
+    appearance:none;
+
+}
+
+
+/* cuando pasa el mouse */
+select:hover {
+
+    background:rgba(96,165,250,0.25);
+
+    transform:translateY(-3px);
+
+}
+
+
+
+/* cuando lo seleccionas */
+select:focus {
+
+    border-color:#a78bfa;
+
+    box-shadow:
+    0 0 20px rgba(96,165,250,.5);
+
+}
+
+
+
+/* opciones */
+select option {
+
+    color:#111827;
+
+    background:white;
+
+}
+
+
+
+/* tarjeta donde está todo */
+
+body::before {
+
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+
+    height:400px;
+
+    background:white;
+
+    opacity:.08;
+
+    border-radius:50%;
+
+    z-index:-1;
+
+}
+.btn-home {
+    text-decoration: none;
+}

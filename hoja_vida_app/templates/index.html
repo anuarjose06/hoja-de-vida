@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'index.css' %}">
+</head>
+<body>
+    <h1>Hoja de vida</h1>
+
+    <p>Este es el ingreso a mi hoja de vida</p>
+
+    <a href="{% url 'perfil' %}" class="btn-home">
+        <button type="button">
+            Perfil profesional
+        </button>
+    </a>
+
+    <select name="" id="opcion">
+        <option value="" disabled selected>Seleccione una opción</option>
+        <option value="{% url 'experiencia_a' %}">Experiencia academica</option>
+        <option value="{% url 'experiencia_l' %}">Experiencia Laboral</option>
+    </select>
+
+    <a href="{% url 'hoobies' %}" class="btn-home">
+        <button type="button">
+            Hoobies
+        </button>
+
+    <a href="{% url 'contactar' %}" class="btn-home">
+        <button type="button">
+            Contactar
+        </button>
+    </a>
+
+    <script>
+    document.getElementById("opcion").addEventListener("change", function() {
+        window.location.href = this.value;
+});
+</script>
+</body>
+</html>
+
+
+
+
+

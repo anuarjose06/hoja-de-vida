@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies</title>
+
+    <link rel="stylesheet" href="{% static 'hoobies.css' %}">
+</head>
+
+<body>
+
+    <h1>Mis Hobbies</h1>
+
+    <div class="contenedor">
+
+        <!-- VIDEO 1 IZQUIERDA -->
+        <div class="bloque izquierda">
+
+            <video controls>
+                <source src="{% static 'videos/f1.mp4' %}" type="video/mp4">
+                
+            </video>
+
+            <div class="texto">
+                <h2>Deportes de competicion</h2>
+                <p>
+                    Me gusta ver carreras de formula 1 y todo lo que tiene que ver con el mundo del motor.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- VIDEO 2 DERECHA -->
+        <div class="bloque derecha">
+
+            <video controls>
+                <source src="{% static 'videos/orign.mp4' %}" type="video/mp4">
+                Tu navegador no soporta video.
+            </video>
+
+            <div class="texto">
+                <h2>Videojuegos</h2>
+                <p>
+                    Me apasiona los videojuegos sobre todo de zombies y/o mundo abierto.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <a href="{% url 'home' %}" class="btn-home">🏠</a>
+    </footer>
+
+</body>
+</html>

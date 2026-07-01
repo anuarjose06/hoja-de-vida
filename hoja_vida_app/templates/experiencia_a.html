@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'experiencia_a.css' %}">
+
+    <title>Experiencia</title>
+</head>
+
+<body>
+
+    <h1>Mi Experiencia</h1>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+            <img src="{% static 'imagenes/html.css.png' %}" alt="Mi foto">
+            <h2>Experiencia Academica 1</h2>
+            <p>
+                Desarrollo de páginas web utilizando HTML y CSS.
+                Creación de interfaces y diseños responsivos.
+            </p>
+        </div>
+        <div class="tarjeta">
+            <img src="{% static 'imagenes/python.webp' %}" alt="Mi foto">
+            <h2>Experiencia 2</h2>
+            <p>
+                Programación con Python y creación de proyectos
+                utilizando lógica de programación.
+            </p>
+        </div>
+        <div class="tarjeta">
+            <img src="{% static 'imagenes/database.png' %}" alt="Mi foto">
+            <h2>Experiencia 3</h2>
+            <p>
+                Manejo de bases de datos MySQL:
+                consultas, tablas, vistas y procedimientos.
+            </p>
+
+        </div>
+        <div class="tarjeta">
+        <img src="{% static 'imagenes/fra.png' %}" alt="Mi foto">
+            <h2>Experiencia 4</h2>
+            <p>
+                Desarrollo de aplicaciones usando JavaScript
+                y frameworks modernos.
+            </p>
+        </div>
+    </div>
+    <!-- Pie de página -->
+    <footer>
+        <a href="{% url 'home' %}" class="btn-home">🏠</a>
+    </footer>
+</body>
+</html>

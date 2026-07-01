@@ -1,0 +1,213 @@
+body{
+    margin:0;
+    min-height:100vh;
+
+    background:
+    radial-gradient(circle at top left,#2563eb,transparent 30%),
+    radial-gradient(circle at bottom right,#7c3aed,transparent 30%),
+    #0f172a;
+
+    font-family:'Segoe UI',sans-serif;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* tarjeta */
+.contactar-card{
+
+    width:500px;
+    padding:50px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+
+    box-shadow:0 25px 50px rgba(0,0,0,.4);
+
+    color:white;
+}
+
+/* titulo */
+.contactar-card h1{
+
+    text-align:center;
+
+    margin-top:0;
+
+    font-size:42px;
+
+    background:linear-gradient(
+    90deg,
+    #60a5fa,
+    #a78bfa
+    );
+
+    background-clip:text;
+    -webkit-background-clip:text;
+
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+}
+
+.contactar-card p{
+
+    text-align:center;
+
+    color:#cbd5e1;
+
+    margin-bottom:30px;
+}
+
+/* inputs */
+.contactar-card input,
+.contactar-card textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    box-sizing:border-box;
+
+    outline:none;
+
+    font-size:16px;
+}
+
+.contactar-card input::placeholder,
+.contactar-card textarea::placeholder{
+
+    color:#cbd5e1;
+}
+
+.contactar-card textarea{
+
+    height:130px;
+
+    resize:none;
+}
+
+/* focus */
+.contactar-card input:focus,
+.contactar-card textarea:focus{
+
+    box-shadow:0 0 15px rgba(96,165,250,.5);
+}
+
+/* botón */
+.contactar-card button{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.contactar-card button:hover{
+
+    background:#7c3aed;
+
+    transform:translateY(-4px);
+}
+
+/* responsive */
+@media(max-width:600px){
+
+    .contactar-card{
+
+        width:90%;
+
+        padding:30px;
+    }
+
+    .contactar-card h1{
+
+        font-size:32px;
+    }
+}
+
+.btn-home {
+
+    margin-top:30px;
+
+    width:60px;
+    height:60px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    background:#2563eb;
+
+    border-radius:50%;
+
+    text-decoration:none;
+
+    font-size:25px;
+
+    transition:.3s;
+
+}
+
+
+.btn-home:hover {
+
+    transform:translateY(-8px);
+
+    background:#7c3aed;
+
+}
+
+.mensaje{
+
+    margin-bottom:20px;
+
+    padding:15px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    font-weight:bold;
+}
+
+.ok{
+    background:rgba(34,197,94,.25);
+    border:1px solid #22c55e;
+}
+
+.error{
+    background:rgba(239,68,68,.25);
+    border:1px solid #ef4444;
+}

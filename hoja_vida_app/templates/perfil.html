@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{%static 'perfil.css' %}">
+
+    <title>Perfil</title>
+</head>
+
+<body>
+
+<div class="perfil">
+
+    <div class="foto">
+        <img src="{% static 'imagenes/foto.jpeg' %}" alt="Mi foto">
+    </div>
+    <div class="contenido">
+        <h3>Perfil Profesional</h3>
+        <h4>
+            Hola soy Anuar Jose Contreras Peñate
+        </h4>
+        <p>
+            Estudio Analisis y desarrollo de software en el sena,
+            estoy en cuarto trimestre, sabiendo hacer el levantamiento
+            de informacion.
+        </p>
+        <p>
+            He aprendido lenguajes de programacion como python,
+            js y php; he aprendido de bases de datos, vistas,
+            cursores y consultas.
+        </p>
+        <a href="{% url 'home' %}" class="btn-home">🏠</a>
+    </div>
+</div>
+
+
+</body>
+</html>

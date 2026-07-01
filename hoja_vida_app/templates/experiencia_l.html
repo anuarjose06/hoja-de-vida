@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'experiencia_l.css' %}">
+
+    <title>Experiencia Laboral</title>
+</head>
+
+<body>
+
+    <h1>Mi Experiencia Laboral</h1>
+
+    <div class="contenedor">
+
+        <div class="tarjeta">
+
+            <img src="{% static 'imagenes/sena.png' %}" alt="Proyecto SENA">
+
+            <h2>Desarrollo de Software - SENA</h2>
+
+            <p>
+                Participé en el desarrollo de un proyecto de software para el
+                SENA, diseñado para apoyar la gestión administrativa de los
+                instructores de zonas rurales. La plataforma permite el
+                registro y la carga de evidencias de formación, así como la
+                gestión de cuentas de cobro de manera organizada y eficiente.
+            </p>
+
+            <p>
+                Durante este proyecto colaboré en el desarrollo de
+                funcionalidades del sistema, la implementación de mejoras y
+                el apoyo en el proceso de construcción de la aplicación,
+                aplicando conocimientos en programación, bases de datos y
+                desarrollo web.
+            </p>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <a href="{% url 'home' %}" class="btn-home">🏠</a>
+    </footer>
+
+</body>
+</html>

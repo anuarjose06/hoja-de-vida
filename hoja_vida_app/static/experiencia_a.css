@@ -1,0 +1,135 @@
+body{
+    min-height:100vh;
+    margin:0;
+    padding:40px 20px;
+
+    background:
+        radial-gradient(circle at top,#2563eb,transparent 35%),
+        #0f172a;
+
+    font-family:"Segoe UI",Arial,sans-serif;
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* Círculo decorativo */
+body::before{
+    content:"";
+    position:fixed;
+    width:450px;
+    height:450px;
+    background:white;
+    opacity:.06;
+    border-radius:50%;
+    top:-120px;
+    left:-120px;
+    z-index:-1;
+}
+
+h1{
+    font-size:55px;
+    margin-bottom:45px;
+
+    background:linear-gradient(90deg,#60a5fa,#a78bfa);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+}
+
+/* Contenedor de las tarjetas */
+.contenedor{
+    width:100%;
+    max-width:900px;
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+/* Tarjetas */
+.tarjeta{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.35);
+
+    transition:.35s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 30px rgba(0,0,0,.45);
+}
+
+/* Imágenes */
+.tarjeta img{
+    width:180px;
+    height:180px;
+
+    object-fit:contain;
+
+    display:block;
+    margin:0 auto 20px;
+
+    border-radius:15px;
+
+    background:white;
+    padding:10px;
+}
+
+/* Títulos */
+.tarjeta h2{
+    color:#60a5fa;
+    margin-bottom:15px;
+}
+
+/* Texto */
+.tarjeta p{
+    color:#e2e8f0;
+    font-size:17px;
+    line-height:1.6;
+}
+
+/* Pie */
+footer{
+    margin-top:40px;
+}
+
+/* Botón Home */
+.btn-home{
+    font-size:40px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn-home:hover{
+    transform:scale(1.2);
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    h1{
+        font-size:40px;
+    }
+
+    .contenedor{
+        grid-template-columns:1fr;
+        max-width:350px;
+    }
+
+    .tarjeta img{
+        width:150px;
+        height:150px;
+    }
+}

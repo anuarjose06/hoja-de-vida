@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <link rel="stylesheet" href="{%static 'contactar.css' %}">
+    <title>Contactame</title>
+</head>
+<body>
+
+    <div class="contactar-card">
+
+    <h1>Contáctanos</h1>
+
+    {% if mensaje %}
+    <div class="mensaje">
+        {{ mensaje }}
+    </div>
+{% endif %}
+
+    <p>Déjanos tu mensaje y te responderemos pronto.</p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <input type="text" name="nombre" placeholder="Nombre completo" required>
+
+        <input type="email" name="correo" placeholder="Correo electrónico" required>
+
+        <input type="text" name="telefono" placeholder="Teléfono" required>
+
+        <textarea name="opinion" placeholder="Escribe tu opinión o mensaje"></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+
+        <a href="{% url 'home' %}" class="btn-home">🏠</a>
+
+    </form>
+
+</div>
+    
+</body>
+</html>
